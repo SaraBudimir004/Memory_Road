@@ -4,6 +4,13 @@ Aplikacija za turiste koji obilaze kulturnu baštinu Hercegovine. Na svakom loka
 
 Nastalo na hakatonu **Hackathon by SUMIT 2026** (tema: Turizam i kulturna baština).
 
+## Prezentacija i demo
+
+- [Demo video: Mostar pješice](https://github.com/SaraBudimir004/Memory_Road/releases/download/v1.0/Mostar-pjesice.mp4) (MP4, 115 MB)
+- [Prezentacija](https://github.com/SaraBudimir004/Memory_Road/releases/download/v1.0/Memory_Road_prezentacija.pptx) (PowerPoint, 122 MB)
+
+Obje datoteke nalaze se i u [Releaseu v1.0](https://github.com/SaraBudimir004/Memory_Road/releases/tag/v1.0).
+
 ## Što aplikacija radi
 **Odabereš rutu.** „Mostar pješice” ili „Hercegovina autom”: 10 lokaliteta (Stari most, Kujundžiluk, Blagaj, Počitelj, Kravice, Radimlja…) na karti, poredanih redom obilaska. Cilj je obići 5.
 
