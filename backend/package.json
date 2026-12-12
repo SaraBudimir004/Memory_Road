@@ -1,0 +1,15 @@
+{
+  "name": "msp-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0",
+    "memory-set-point": "file:.."
+  },
+  "private": true,
+  "type": "module"
+}

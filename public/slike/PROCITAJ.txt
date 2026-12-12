@@ -1,0 +1,6 @@
+Ovdje stavite vlastite fotografije lokaliteta za 3D turu.
+Naziv fajla = ID lokaliteta + .jpg (npr. 4.jpg za Stari most).
+ID-jevi su u src/data/lokaliteti.ts (1 = Muslibegovića kuća, 2 = Koski Mehmed-pašina džamija, 3 = Kujundžiluk,
+4 = Stari most, 5 = Kriva ćuprija, 6 = Partizansko groblje, 7 = Blagaj, 8 = Radimlja, 9 = Počitelj, 10 = Kravice ...).
+Koristite samo fotografije koje ste sami snimili ili za koje imate pravo korištenja.
+Ako fotografije nema, kartica prikazuje fotografiju posjetitelja ili ilustraciju.

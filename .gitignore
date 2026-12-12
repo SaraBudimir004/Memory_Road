@@ -1,0 +1,30 @@
+# Ovisnosti (instaliraju se s npm install)
+node_modules/
+
+# Build
+dist/
+
+# Tajni ključevi: na GitHub ide samo .env.example
+.env
+.env.*
+!.env.example
+
+# Hardhat: generira se pri kompajliranju i deployu
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+contracts/coverage/
+contracts/deployments/localhost.json
+
+# Podaci backenda: računi, lozinke (sažeci), novčanici i fotografije korisnika
+backend/data/
+
+# Interne bilješke s hakatona
+CLAUDE.md
+
+# Sustav i editori
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

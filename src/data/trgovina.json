@@ -1,0 +1,20 @@
+{
+  "naziv": "Memory Road trgovina",
+  "adresa": "0x5D336CdaC282c884Bf9068fF8A153879336a8635",
+  "predmeti": [
+    { "id": "okvir-zlatni", "vrsta": "okvir", "naziv": "Zlatni okvir", "opis": "Sjaj zlatnih pečata", "cijena": 20 },
+    { "id": "okvir-smaragd", "vrsta": "okvir", "naziv": "Smaragdna Neretva", "opis": "Boja rijeke ispod mosta", "cijena": 30 },
+    { "id": "okvir-neon", "vrsta": "okvir", "naziv": "Noćna svjetla", "opis": "Pulsirajući neonski okvir", "cijena": 40 },
+    { "id": "okvir-kamen", "vrsta": "okvir", "naziv": "Kameni luk", "opis": "Tenelija, kamen Starog mosta", "cijena": 50 },
+
+    { "id": "poz-nocni", "vrsta": "pozadina", "naziv": "Noćni Mostar", "opis": "Zvjezdano nebo nad gradom", "cijena": 30 },
+    { "id": "poz-neretva", "vrsta": "pozadina", "naziv": "Smaragdna rijeka", "opis": "Valovi Neretve", "cijena": 30 },
+    { "id": "poz-zalazak", "vrsta": "pozadina", "naziv": "Zalazak nad Hercegovinom", "opis": "Topli tonovi sumraka", "cijena": 40 },
+    { "id": "poz-zlato", "vrsta": "pozadina", "naziv": "Zlatna karavana", "opis": "Za prave putnike", "cijena": 60 },
+
+    { "id": "tit-cuvar", "vrsta": "titula", "naziv": "Čuvar mosta", "opis": "Titula ispod imena", "cijena": 20 },
+    { "id": "tit-kujundzija", "vrsta": "titula", "naziv": "Prijatelj kujundžija", "opis": "Titula ispod imena", "cijena": 20 },
+    { "id": "tit-karavan", "vrsta": "titula", "naziv": "Vođa karavane", "opis": "Titula ispod imena", "cijena": 40 },
+    { "id": "tit-legenda", "vrsta": "titula", "naziv": "Legenda Hercegovine", "opis": "Najrjeđa titula", "cijena": 80 }
+  ]
+}

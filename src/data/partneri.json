@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bakrorezac",
+    "naziv": "Bakrorezačka radnja (primjer)",
+    "vrsta": "Obrt",
+    "mjesto": "Mostar, Kujundžiluk",
+    "lokalitetId": 3,
+    "adresa": "0xE9382b0cD2073851d505aD3561FfE379EfC3b2eE",
+    "pogodnosti": [
+      { "id": "popust10", "opis": "10% popusta na bakrene suvenire", "bodova": 20 },
+      { "id": "radionica", "opis": "Besplatan pogled u radionicu i demonstracija zanata", "bodova": 10 }
+    ]
+  },
+  {
+    "id": "kafana-most",
+    "naziv": "Kafana kod mosta (primjer)",
+    "vrsta": "Ugostitelj",
+    "mjesto": "Mostar, Stari most",
+    "lokalitetId": 4,
+    "adresa": "0xE983605279B2DD35b50Ab9dcB3b42Bfd18348fcc",
+    "pogodnosti": [
+      { "id": "kava", "opis": "Bosanska kava gratis", "bodova": 10 },
+      { "id": "limunada", "opis": "Domaća limunada i baklava", "bodova": 20 }
+    ]
+  },
+  {
+    "id": "konoba-buna",
+    "naziv": "Konoba uz Bunu (primjer)",
+    "vrsta": "Ugostitelj",
+    "mjesto": "Blagaj",
+    "lokalitetId": 7,
+    "adresa": "0xCB9910B87F171a6868dC18534F857F7c7f8465Bf",
+    "pogodnosti": [
+      { "id": "rucak15", "opis": "15% popusta na ručak (pastrva)", "bodova": 30 },
+      { "id": "kava", "opis": "Kava uz vrelo Bune gratis", "bodova": 10 }
+    ]
+  },
+  {
+    "id": "cajdzinica",
+    "naziv": "Čajdžinica Stari grad (primjer)",
+    "vrsta": "Ugostitelj",
+    "mjesto": "Počitelj",
+    "lokalitetId": 9,
+    "adresa": "0x5a579E98878fE6A399Ec6ace34B09Caf00DeD8bE",
+    "pogodnosti": [{ "id": "caj", "opis": "Sok ili čaj od nara gratis", "bodova": 10 }]
+  },
+  {
+    "id": "vinski-podrum",
+    "naziv": "Vinski podrum (primjer)",
+    "vrsta": "Vinarija",
+    "mjesto": "Trebinje",
+    "lokalitetId": 16,
+    "adresa": "0x9caAc5239918cb781EdDc0be3F884017613fFb3d",
+    "pogodnosti": [{ "id": "degustacija", "opis": "20% popusta na degustaciju lokalnih vina", "bodova": 30 }]
+  }
+]
