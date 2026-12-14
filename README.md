@@ -58,6 +58,3 @@ npm install --prefix backend
 | 3 · aplikacija | `npm run dev` |
 
 **3. Otvori** http://localhost:5173
-
-
-
